@@ -8,6 +8,9 @@
   <a href="music-dashboard/pages/index.md">Dashboard source</a>
 </p>
 
+> [!WARNING]
+> The Last.fm API has disabled access for free accounts. This project will not be able to fetch new scrobbles unless you have a paid Last.fm subscription. See [Last.fm API documentation](https://www.last.fm/api) for details.
+
 ## What this project is About
 
 This project is an end-to-end analytics workflow: Last.fm data is fetched incrementally, normalized into a relational DuckDB warehouse, transformed through SQL, and published as an interactive Evidence dashboard through GitHub Actions.
