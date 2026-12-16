@@ -19,3 +19,6 @@ music.py
 
 # IDE
 .vscode/
+
+# Environment variables
+.env
