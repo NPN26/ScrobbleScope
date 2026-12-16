@@ -1,4 +1,4 @@
 duckdb
 pandas
 requests
-dotenv
+python-dotenv
