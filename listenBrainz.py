@@ -2,11 +2,8 @@ import os
 import sys
 import time
 import requests
-from dotenv import load_dotenv
 
-load_dotenv()
-
-TOKEN = os.getenv("TOKEN")
+TOKEN = os.environ.get("TOKEN")
 BASE_URL = "https://api.listenbrainz.org"
 RATE_LIMIT_DELAY = 1.0
 
